@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 147
-- grooming-portal: maintenance and dependency updates (2026-11-28 14:08)
+## Sprint 149
+- grooming-portal: maintenance and dependency updates (2026-11-29 14:04)
